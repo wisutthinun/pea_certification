@@ -23,6 +23,7 @@
             --accent: #06b6d4;
             --success: #10b981;
             --warning: #f59e0b;
+            --danger: #ef4444;
             --text-main: #f8fafc;
             --text-muted: #94a3b8;
             --text-dim: #64748b;
@@ -39,7 +40,7 @@
             background: var(--bg-gradient);
             color: var(--text-main);
             min-height: 100vh;
-            padding: 24px;
+            padding: 20px;
             display: flex;
             justify-content: center;
             align-items: center;
@@ -48,14 +49,14 @@
 
         /* Container designed for 1-Page Presentation Overview */
         .infographic-container {
-            max-width: 1420px;
+            max-width: 1440px;
             width: 100%;
-            background: rgba(15, 23, 42, 0.8);
+            background: rgba(15, 23, 42, 0.82);
             backdrop-filter: blur(16px);
             -webkit-backdrop-filter: blur(16px);
             border: 1px solid var(--card-border);
             border-radius: 24px;
-            padding: 28px 32px;
+            padding: 24px 28px;
             box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.6);
             position: relative;
         }
@@ -63,7 +64,7 @@
         /* Header */
         header {
             text-align: center;
-            margin-bottom: 22px;
+            margin-bottom: 18px;
             position: relative;
         }
 
@@ -74,16 +75,16 @@
             background: rgba(99, 102, 241, 0.15);
             border: 1px solid rgba(99, 102, 241, 0.3);
             color: var(--primary-light);
-            padding: 5px 16px;
+            padding: 4px 14px;
             border-radius: 50px;
-            font-size: 0.85rem;
+            font-size: 0.82rem;
             font-weight: 500;
-            margin-bottom: 8px;
+            margin-bottom: 6px;
             letter-spacing: 0.5px;
         }
 
         h1 {
-            font-size: 1.95rem;
+            font-size: 1.85rem;
             font-weight: 700;
             background: linear-gradient(90deg, #ffffff 0%, #cbd5e1 50%, #818cf8 100%);
             -webkit-background-clip: text;
@@ -93,7 +94,7 @@
 
         .subtitle {
             color: var(--text-muted);
-            font-size: 0.95rem;
+            font-size: 0.92rem;
             font-weight: 300;
         }
 
@@ -101,28 +102,28 @@
         .stats-bar {
             display: grid;
             grid-template-columns: repeat(4, 1fr);
-            gap: 14px;
-            margin-bottom: 20px;
+            gap: 12px;
+            margin-bottom: 16px;
         }
 
         .stat-card {
             background: rgba(0, 0, 0, 0.35);
             border: 1px solid rgba(255, 255, 255, 0.08);
-            border-radius: 14px;
-            padding: 12px 16px;
+            border-radius: 12px;
+            padding: 10px 14px;
             display: flex;
             align-items: center;
-            gap: 14px;
+            gap: 12px;
         }
 
         .stat-icon {
-            width: 40px;
-            height: 40px;
-            border-radius: 10px;
+            width: 36px;
+            height: 36px;
+            border-radius: 8px;
             display: flex;
             align-items: center;
             justify-content: center;
-            font-size: 1.1rem;
+            font-size: 1rem;
             flex-shrink: 0;
         }
 
@@ -132,112 +133,73 @@
         .stat-icon.cyan { background: rgba(6, 182, 212, 0.2); color: #06b6d4; }
 
         .stat-data h3 {
-            font-size: 1.3rem;
+            font-size: 1.2rem;
             font-weight: 700;
             color: #ffffff;
             line-height: 1.1;
         }
 
         .stat-data p {
-            font-size: 0.76rem;
+            font-size: 0.74rem;
             color: var(--text-dim);
             margin-top: 2px;
         }
 
-        /* Core Philosophy Banner: Mindset vs Support */
-        .philosophy-card {
-            background: linear-gradient(135deg, rgba(99, 102, 241, 0.1) 0%, rgba(236, 72, 153, 0.1) 100%);
-            border: 1px solid rgba(99, 102, 241, 0.25);
-            border-radius: 16px;
-            padding: 16px 20px;
-            margin-bottom: 22px;
+        /* 8-Step Framework Bar */
+        .framework-flow {
+            background: rgba(0, 0, 0, 0.3);
+            border: 1px solid rgba(99, 102, 241, 0.2);
+            border-radius: 12px;
+            padding: 10px 16px;
+            margin-bottom: 16px;
             display: flex;
             align-items: center;
             justify-content: space-between;
-            gap: 20px;
-            position: relative;
-            overflow: hidden;
+            gap: 6px;
+            overflow-x: auto;
         }
 
-        .philosophy-card::before {
-            content: '';
-            position: absolute;
-            top: 0; left: 0; width: 4px; height: 100%;
-            background: linear-gradient(180deg, var(--primary) 0%, var(--secondary) 100%);
-        }
-
-        .philosophy-text {
-            flex: 1;
-        }
-
-        .philosophy-title {
-            font-size: 1.02rem;
-            font-weight: 600;
-            color: #ffffff;
-            margin-bottom: 4px;
+        .flow-step {
             display: flex;
             align-items: center;
-            gap: 8px;
-        }
-
-        .philosophy-desc {
-            font-size: 0.88rem;
-            color: var(--text-muted);
-            line-height: 1.45;
-        }
-
-        /* Ratio Indicator Box */
-        .ratio-box {
-            display: flex;
-            gap: 14px;
-            align-items: center;
-            background: rgba(0, 0, 0, 0.35);
-            padding: 10px 18px;
-            border-radius: 12px;
-            border: 1px solid rgba(255, 255, 255, 0.08);
-            min-width: 310px;
-        }
-
-        .ratio-item {
-            text-align: center;
-            flex: 1;
-        }
-
-        .ratio-num {
-            font-size: 1.6rem;
-            font-weight: 700;
-            line-height: 1;
-        }
-
-        .ratio-num.primary { color: #818cf8; }
-        .ratio-num.secondary { color: #06b6d4; }
-
-        .ratio-label {
-            font-size: 0.72rem;
-            color: var(--text-dim);
-            margin-top: 3px;
+            gap: 6px;
+            font-size: 0.78rem;
+            font-weight: 500;
+            color: #cbd5e1;
             white-space: nowrap;
         }
 
-        .ratio-divider {
-            font-size: 1.3rem;
-            color: var(--text-dim);
-            font-weight: 300;
+        .flow-badge {
+            background: rgba(99, 102, 241, 0.25);
+            color: var(--primary-light);
+            width: 22px;
+            height: 22px;
+            border-radius: 50%;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 0.7rem;
+            font-weight: 700;
         }
 
-        /* Main 4-Grid Layout */
+        .flow-arrow {
+            color: var(--text-dim);
+            font-size: 0.7rem;
+        }
+
+        /* 4-Grid Layout */
         .grid-4 {
             display: grid;
             grid-template-columns: repeat(4, 1fr);
-            gap: 16px;
-            margin-bottom: 22px;
+            gap: 14px;
+            margin-bottom: 16px;
         }
 
         .pillar-card {
             background: var(--card-bg);
             border: 1px solid var(--card-border);
-            border-radius: 16px;
-            padding: 16px;
+            border-radius: 14px;
+            padding: 14px;
             transition: all 0.3s ease;
             position: relative;
             display: flex;
@@ -245,26 +207,26 @@
         }
 
         .pillar-card:hover {
-            transform: translateY(-3px);
+            transform: translateY(-2px);
             border-color: var(--card-hover-border);
-            box-shadow: 0 10px 20px -8px rgba(99, 102, 241, 0.3);
+            box-shadow: 0 8px 16px -6px rgba(99, 102, 241, 0.3);
         }
 
         .pillar-header {
             display: flex;
             align-items: center;
-            gap: 10px;
-            margin-bottom: 12px;
+            gap: 8px;
+            margin-bottom: 10px;
         }
 
         .pillar-icon {
-            width: 38px;
-            height: 38px;
-            border-radius: 10px;
+            width: 34px;
+            height: 34px;
+            border-radius: 8px;
             display: flex;
             align-items: center;
             justify-content: center;
-            font-size: 1.1rem;
+            font-size: 1rem;
             flex-shrink: 0;
         }
 
@@ -274,18 +236,18 @@
         .pillar-4 .pillar-icon { background: rgba(16, 185, 129, 0.2); color: #10b981; }
 
         .pillar-title {
-            font-size: 0.98rem;
+            font-size: 0.92rem;
             font-weight: 600;
             color: #ffffff;
         }
 
         .pillar-tag {
-            font-size: 0.7rem;
-            padding: 2px 7px;
-            border-radius: 5px;
+            font-size: 0.68rem;
+            padding: 1px 6px;
+            border-radius: 4px;
             font-weight: 500;
             display: inline-block;
-            margin-top: 2px;
+            margin-top: 1px;
         }
 
         .tag-main { background: rgba(129, 140, 248, 0.25); color: #a5b4fc; }
@@ -295,142 +257,134 @@
             list-style: none;
             display: flex;
             flex-direction: column;
-            gap: 8px;
+            gap: 6px;
             flex: 1;
         }
 
         .pillar-list li {
-            font-size: 0.82rem;
+            font-size: 0.8rem;
             color: var(--text-muted);
-            line-height: 1.4;
+            line-height: 1.35;
             position: relative;
-            padding-left: 16px;
+            padding-left: 14px;
         }
 
         .pillar-list li::before {
             content: '•';
             position: absolute;
-            left: 3px;
+            left: 2px;
             color: var(--primary-light);
             font-weight: bold;
         }
 
-        /* Bottom Section: 2 Columns (Roadmap & Executive Recommendations) */
+        /* Bottom Section: 2 Columns (Readiness Model & Strategic Recommendations) */
         .bottom-grid {
             display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 16px;
+            grid-template-columns: 1.1fr 0.9fr;
+            gap: 14px;
         }
 
         .section-box {
             background: var(--card-bg);
             border: 1px solid var(--card-border);
-            border-radius: 16px;
-            padding: 18px;
+            border-radius: 14px;
+            padding: 16px;
         }
 
         .section-title {
-            font-size: 1.02rem;
+            font-size: 0.95rem;
             font-weight: 600;
             color: #ffffff;
-            margin-bottom: 12px;
+            margin-bottom: 10px;
             display: flex;
             align-items: center;
             gap: 8px;
             border-bottom: 1px solid rgba(255, 255, 255, 0.08);
-            padding-bottom: 8px;
+            padding-bottom: 6px;
         }
 
         .section-title i {
             color: var(--accent);
         }
 
-        /* Roadmap Steps */
-        .roadmap-timeline {
-            display: flex;
-            flex-direction: column;
-            gap: 10px;
+        /* RAG Readiness Table */
+        .rag-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 0.78rem;
+            margin-bottom: 10px;
         }
 
-        .roadmap-step {
-            display: flex;
-            align-items: flex-start;
-            gap: 12px;
-            background: rgba(0, 0, 0, 0.2);
-            padding: 10px 12px;
-            border-radius: 10px;
-            border: 1px solid rgba(255, 255, 255, 0.05);
+        .rag-table th {
+            background: rgba(0, 0, 0, 0.3);
+            color: var(--text-main);
+            padding: 6px 8px;
+            text-align: left;
+            border-bottom: 1px solid var(--card-border);
+            font-weight: 600;
         }
 
-        .step-badge {
-            background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
-            color: #fff;
-            font-size: 0.72rem;
-            font-weight: 700;
-            width: 26px;
-            height: 26px;
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            flex-shrink: 0;
-        }
-
-        .step-content h4 {
-            font-size: 0.88rem;
-            color: #f1f5f9;
-            margin-bottom: 2px;
-        }
-
-        .step-content p {
-            font-size: 0.79rem;
+        .rag-table td {
+            padding: 6px 8px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.04);
             color: var(--text-muted);
-            line-height: 1.35;
         }
+
+        .status-dot {
+            display: inline-block;
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            margin-right: 4px;
+        }
+
+        .dot-green { background: #10b981; box-shadow: 0 0 6px rgba(16, 185, 129, 0.6); }
+        .dot-yellow { background: #f59e0b; box-shadow: 0 0 6px rgba(245, 158, 11, 0.6); }
+        .dot-red { background: #ef4444; box-shadow: 0 0 6px rgba(239, 68, 68, 0.6); }
 
         /* Recommendation Bullets */
         .rec-grid {
             display: flex;
             flex-direction: column;
-            gap: 10px;
+            gap: 8px;
         }
 
         .rec-item {
             display: flex;
-            gap: 10px;
+            gap: 8px;
             background: rgba(255, 255, 255, 0.03);
             border-left: 3px solid var(--accent);
-            padding: 9px 12px;
-            border-radius: 0 8px 8px 0;
+            padding: 8px 10px;
+            border-radius: 0 6px 6px 0;
         }
 
         .rec-icon {
             color: var(--accent);
-            font-size: 0.95rem;
+            font-size: 0.9rem;
             margin-top: 2px;
         }
 
         .rec-text h4 {
-            font-size: 0.86rem;
+            font-size: 0.82rem;
             color: #ffffff;
-            margin-bottom: 2px;
+            margin-bottom: 1px;
         }
 
         .rec-text p {
-            font-size: 0.79rem;
+            font-size: 0.76rem;
             color: var(--text-muted);
-            line-height: 1.35;
+            line-height: 1.3;
         }
 
         /* Action Footer */
         .action-bar {
-            margin-top: 18px;
+            margin-top: 14px;
             display: flex;
             justify-content: space-between;
             align-items: center;
-            padding-top: 14px;
+            padding-top: 10px;
             border-top: 1px solid rgba(255, 255, 255, 0.08);
-            font-size: 0.78rem;
+            font-size: 0.76rem;
             color: var(--text-dim);
         }
 
@@ -438,10 +392,10 @@
             background: rgba(99, 102, 241, 0.2);
             border: 1px solid var(--primary-light);
             color: #ffffff;
-            padding: 7px 16px;
-            border-radius: 8px;
+            padding: 6px 14px;
+            border-radius: 6px;
             cursor: pointer;
-            font-size: 0.82rem;
+            font-size: 0.8rem;
             display: flex;
             align-items: center;
             gap: 6px;
@@ -450,7 +404,7 @@
 
         .btn-print:hover {
             background: var(--primary);
-            box-shadow: 0 0 15px rgba(99, 102, 241, 0.5);
+            box-shadow: 0 0 12px rgba(99, 102, 241, 0.5);
         }
 
         /* Responsive Layout Adjustments */
@@ -458,16 +412,14 @@
             .stats-bar { grid-template-columns: repeat(2, 1fr); }
             .grid-4 { grid-template-columns: repeat(2, 1fr); }
             .bottom-grid { grid-template-columns: 1fr; }
-            .philosophy-card { flex-direction: column; align-items: flex-start; }
-            .ratio-box { width: 100%; }
         }
 
         @media (max-width: 640px) {
             .stats-bar { grid-template-columns: 1fr; }
             .grid-4 { grid-template-columns: 1fr; }
-            body { padding: 10px; }
-            .infographic-container { padding: 14px; }
-            h1 { font-size: 1.4rem; }
+            body { padding: 8px; }
+            .infographic-container { padding: 12px; }
+            h1 { font-size: 1.3rem; }
         }
 
         /* Print Style optimization */
@@ -478,13 +430,13 @@
                 border: none !important; box-shadow: none !important;
                 max-width: 100% !important; padding: 0 !important;
             }
-            h1, .pillar-title, .section-title, .philosophy-card, .step-content h4, .rec-text h4, .stat-data h3 {
+            h1, .pillar-title, .section-title, .step-content h4, .rec-text h4, .stat-data h3 {
                 color: #000000 !important; -webkit-text-fill-color: initial !important;
             }
-            .pillar-card, .section-box, .philosophy-card, .ratio-box, .roadmap-step, .stat-card {
+            .pillar-card, .section-box, .ratio-box, .stat-card, .framework-flow, .rag-table th {
                 background: #f8fafc !important; border: 1px solid #cbd5e1 !important; color: #000000 !important;
             }
-            .pillar-list li, .philosophy-desc, .step-content p, .rec-text p, .subtitle, .stat-data p {
+            .pillar-list li, .step-content p, .rec-text p, .subtitle, .stat-data p, .rag-table td {
                 color: #334155 !important;
             }
             .btn-print { display: none; }
@@ -500,10 +452,10 @@
                 <i class="fa-solid fa-bolt"></i> สคร. Framework Alignment
             </div>
             <h1>การส่งเสริมวุฒิบัตรวิชาชีพตรวจสอบภายใน</h1>
-            <p class="subtitle">การยกระดับสมรรถนะผู้ตรวจสอบภายในสู่วุฒิบัตรสากล ตามแผนกลยุทธ์ สตภ. พ.ศ. 2567-2571 (ทบทวนปี 2569)</p>
+            <p class="subtitle">การยกระดับสมรรถนะผู้ตรวจสอบภายในสู่วุฒิบัตรสากล ตามแผนปฏิบัติการพัฒนาศักยภาพผู้ตรวจสอบภายใน พ.ศ. 2567-2571 (ปี 2569)</p>
         </header>
 
-        <!-- Executive Real Stats Dashboard (กฟน.) -->
+        <!-- Executive Real Stats Dashboard -->
         <div class="stats-bar">
             <div class="stat-card">
                 <div class="stat-icon blue"><i class="fa-solid fa-users"></i></div>
@@ -535,28 +487,23 @@
             </div>
         </div>
 
-        <!-- Core Philosophy Banner: Mindset vs Support -->
-        <div class="philosophy-card">
-            <div class="philosophy-text">
-                <div class="philosophy-title">
-                    <i class="fa-solid fa-compass-drafting" style="color: var(--secondary);"></i>
-                    ปรัชญาหลัก (Core Philosophy): ความทุ่มเทส่วนบุคคลเป็นหลัก (80%) – องค์กรสนับสนุน 100% ทุกรายการ (20%)
-                </div>
-                <div class="philosophy-desc">
-                    การสอบได้รับวุฒิบัตร (CPIAT / CIA / CISA / CFE) ต้องอาศัย <b>"ความสมัครใจ ทุ่มเท และเสียสละเวลาส่วนตัว (80%)"</b> โดยอบรมวัน ส.-อา. ต้องเข้าเรียนไม่น้อยกว่า <b>80%</b> จึงมีสิทธิ์สอบ โดยสำนักตรวจสอบภายในสนับสนุนค่าใช้จ่าย 100% (ค่าอบรม ค่าติว 1 ครั้ง/Part ค่าสอบ 3 ครั้ง/Part ค่าสมาชิก และค่าต่ออายุรายปี/CPE)
-                </div>
-            </div>
-            <div class="ratio-box">
-                <div class="ratio-item">
-                    <div class="ratio-num primary">80%</div>
-                    <div class="ratio-label">Voluntary & Self-Drive<br>(สมัครใจ & อบรม ส.-อา. &gt; 80%)</div>
-                </div>
-                <div class="ratio-divider">+</div>
-                <div class="ratio-item">
-                    <div class="ratio-num secondary">20%</div>
-                    <div class="ratio-label">100% Subsidized Expenses<br>(หนุน 10 รายการสอบ 3 ครั้ง & ต่อรายปี)</div>
-                </div>
-            </div>
+        <!-- 8-Step Integrated Professional Framework -->
+        <div class="framework-flow">
+            <div class="flow-step"><span class="flow-badge">1</span> Identify คัดเลือก</div>
+            <div class="flow-arrow"><i class="fa-solid fa-chevron-right"></i></div>
+            <div class="flow-step"><span class="flow-badge">2</span> Select ประเมินความพร้อม</div>
+            <div class="flow-arrow"><i class="fa-solid fa-chevron-right"></i></div>
+            <div class="flow-step"><span class="flow-badge">3</span> Assess Pre-Test</div>
+            <div class="flow-arrow"><i class="fa-solid fa-chevron-right"></i></div>
+            <div class="flow-step"><span class="flow-badge">4</span> Develop อบรม/ติวเข้ม</div>
+            <div class="flow-arrow"><i class="fa-solid fa-chevron-right"></i></div>
+            <div class="flow-step"><span class="flow-badge">5</span> Practice Mock-Up (3 รอบ)</div>
+            <div class="flow-arrow"><i class="fa-solid fa-chevron-right"></i></div>
+            <div class="flow-step"><span class="flow-badge">6</span> Coach ติวเฉพาะบุคคล</div>
+            <div class="flow-arrow"><i class="fa-solid fa-chevron-right"></i></div>
+            <div class="flow-step"><span class="flow-badge">7</span> Examine สอบจริง</div>
+            <div class="flow-arrow"><i class="fa-solid fa-chevron-right"></i></div>
+            <div class="flow-step"><span class="flow-badge">8</span> Retain รักษาบุคลากร</div>
         </div>
 
         <!-- 4 Key Pillars -->
@@ -568,14 +515,14 @@
                         <i class="fa-solid fa-user-astronaut"></i>
                     </div>
                     <div>
-                        <div class="pillar-title">1. Personal Commitment</div>
-                        <span class="pillar-tag tag-main">ปัจจัยหลัก (Voluntary 80%)</span>
+                        <div class="pillar-title">1. Voluntary Commitment</div>
+                        <span class="pillar-tag tag-main">สมัครใจ (80%)</span>
                     </div>
                 </div>
                 <ul class="pillar-list">
-                    <li><b>Voluntary Basis:</b> สมัครใจด้วยตนเอง มีความตั้งใจและทุ่มเทจริงจัง</li>
-                    <li><b>Weekend Class Discipline:</b> อบรมวันเสาร์-อาทิตย์ เข้าเรียนไม่น้อยกว่า 80%</li>
-                    <li><b>Individual Target:</b> สอดรับแผนพัฒนา สตภ. 2567-2571 (ปีละ 10 คน)</li>
+                    <li><b>Voluntary Basis:</b> คัดเลือกผู้สมัครจากความสมัครใจ ทุ่มเท และเสียสละเวลา</li>
+                    <li><b>Weekend Attendance >=80%:</b> อบรม ส.-อา. ต้องเข้าเรียนไม่น้อยกว่า 80%</li>
+                    <li><b>Target Engagement:</b> มีผู้เข้าร่วมตามเป้าหมาย 100% (KPI 1 >=90%)</li>
                 </ul>
             </div>
 
@@ -586,14 +533,14 @@
                         <i class="fa-solid fa-hand-holding-dollar"></i>
                     </div>
                     <div>
-                        <div class="pillar-title">2. 100% Full Financial Coverage</div>
-                        <span class="pillar-tag tag-sub">ปัจจัยหนุน (10 รายการ)</span>
+                        <div class="pillar-title">2. 100% Full Subsidies</div>
+                        <span class="pillar-tag tag-sub">หนุน 10 รายการ</span>
                     </div>
                 </div>
                 <ul class="pillar-list">
-                    <li><b>Subsidized Items:</b> ค่าลงทะเบียน ค่าหนังสือ ค่าบำรุงสมาชิก ค่าคลังข้อสอบ</li>
-                    <li><b>Pre-Exam Tutoring:</b> สนับสนุนค่าติวก่อนสอบ 1 ครั้ง / Part</li>
-                    <li><b>3 Exam Attempts:</b> ค่าธรรมเนียมสอบ 100% สูงสุด 3 ครั้ง / Part</li>
+                    <li><b>10 Subsidized Items:</b> ค่าแรกเข้า หนังสือ สมาชิก คลังข้อสอบ ขึ้นทะเบียน</li>
+                    <li><b>Tutoring & Exams:</b> ค่าติว 1 ครั้ง/Part + ค่าสอบ 100% (3 ครั้ง/Part)</li>
+                    <li><b>In-House CPE Workshops:</b> จัดสัมมนาเฉพาะทางเก็บ CPE ฟรี 100%</li>
                 </ul>
             </div>
 
@@ -601,17 +548,17 @@
             <div class="pillar-card pillar-3">
                 <div class="pillar-header">
                     <div class="pillar-icon">
-                        <i class="fa-solid fa-brain"></i>
+                        <i class="fa-solid fa-square-poll-vertical"></i>
                     </div>
                     <div>
-                        <div class="pillar-title">3. Modern AI & Mock Readiness</div>
-                        <span class="pillar-tag tag-sub">นวัตกรรมเตรียมสอบ</span>
+                        <div class="pillar-title">3. CPIAT Readiness Program</div>
+                        <span class="pillar-tag tag-sub">Mock & Coaching</span>
                     </div>
                 </div>
                 <ul class="pillar-list">
-                    <li><b>Mock Readiness Gateway:</b> ทดสอบผ่าน Mock &gt;75% ก่อนลงสอบจริง การันตีผ่าน</li>
-                    <li><b>Study Squads & AI Bot:</b> สรุปมาตรฐาน TH/EN ด้วย AI ช่วยย่นเวลาอ่านสอบ</li>
-                    <li><b>Quarterly Advisory Call:</b> รายงาน AuditCom และติดตามช่วยเหลือเมื่อล่าช้า</li>
+                    <li><b>Mock-Up Test 3 Rounds:</b> 1) Gap Analysis 2) Progress 3) Final Exam</li>
+                    <li><b>Individual Coaching:</b> คณะทำงานช่วยติวรายบุคคลในหมวดวิชาคะแนนต่ำ</li>
+                    <li><b>Target Score Growth:</b> คะแนน Mock ครั้งสุดท้ายเพิ่มจาก Pre-Test >=20%</li>
                 </ul>
             </div>
 
@@ -619,78 +566,104 @@
             <div class="pillar-card pillar-4">
                 <div class="pillar-header">
                     <div class="pillar-icon">
-                        <i class="fa-solid fa-lightbulb"></i>
+                        <i class="fa-solid fa-sliders"></i>
                     </div>
                     <div>
-                        <div class="pillar-title">4. CPIAT Fast-Bridge & In-House CPE</div>
-                        <span class="pillar-tag tag-sub">ยกระดับสากล & CPE</span>
+                        <div class="pillar-title">4. Governance & RAG Tracking</div>
+                        <span class="pillar-tag tag-sub">ติดตาม 4 รอบ/ปี</span>
                     </div>
                 </div>
                 <ul class="pillar-list">
-                    <li><b>CPIAT Fast-Bridge:</b> ต่อยอด CPIAT 16 คนสู่ CIA/CISA ทันที รับเกณฑ์ปี 2570</li>
-                    <li><b>In-House CPE Workshops:</b> จัดสัมมนาเฉพาะทางเก็บชั่วโมง CPE ภายในองค์กร</li>
-                    <li><b>Credit Score (Career Path):</b> บรรจุในระบบ HR (ข้อ 3.2 คุณวุฒิ/Cert)</li>
+                    <li><b>4 Governance Reviews:</b> ม.ค. (Kickoff) เม.ย. ก.ค. ต.ค. สรุปผล ธ.ค.</li>
+                    <li><b>AuditCom Quarterly Report:</b> รายงาน กก. ตรวจสอบทุกไตรมาส</li>
+                    <li><b>HR Credit Score (3.2):</b> บรรจุสะสมในระบบ Career Path สตภ.</li>
                 </ul>
             </div>
         </div>
 
-        <!-- Bottom Grid: Step-by-Step Roadmap & Executive Recommendations -->
+        <!-- Bottom Grid: Readiness Dashboard & Strategic Recommendations -->
         <div class="bottom-grid">
-            <!-- Left: Certification Roadmap -->
+            <!-- Left: CPIAT Readiness Dashboard Sample -->
             <div class="section-box">
                 <div class="section-title">
-                    <i class="fa-solid fa-route"></i> Roadmap สตภ. สู่มาตรฐานสากล (ปี 2569 - 2571)
+                    <i class="fa-solid fa-gauge-high"></i> ระบบติดตามผู้เข้าร่วมแบบ "รายบุคคล" (CPIAT Readiness Dashboard)
                 </div>
-                <div class="roadmap-timeline">
-                    <div class="roadmap-step">
-                        <div class="step-badge">1</div>
-                        <div class="step-content">
-                            <h4>เฟส 1: ปูพื้นฐาน CPIAT & บรรจุผู้เข้าใหม่ (Month 1-3)</h4>
-                            <p>บรรจุ CPIAT ในแผนอบรมพนักงานใหม่ / อนุมัติทุน 100% / ติว ส.-อา. (เข้าเรียน &gt; 80%) เพื่อสอบ CPIAT</p>
-                        </div>
-                    </div>
-                    <div class="roadmap-step">
-                        <div class="step-badge">2</div>
-                        <div class="step-content">
-                            <h4>เฟส 2: CPIAT Fast-Bridge & Mock Gateway (Month 4-9)</h4>
-                            <p>ผ่าน Mock Gateway &gt;75% ก่อนสอบจริง / ขยับ CPIAT 16 คนสู่ CIA/CISA/CFE สากล สนับสนุน 3 ครั้ง/Part</p>
-                        </div>
-                    </div>
-                    <div class="roadmap-step">
-                        <div class="step-badge">3</div>
-                        <div class="step-content">
-                            <h4>เฟส 3: In-House CPE & Audit Leader (Month 10+)</h4>
-                            <p>จัดสัมมนาเก็บ CPE ภายใน / สะสม Credit Score (ข้อ 3.2) / แต่งตั้งเป็น Leader การตรวจสอบด้านเทคนิค หรือที่มีความสำคัญ</p>
-                        </div>
-                    </div>
-                </div>
+                <table class="rag-table">
+                    <thead>
+                        <tr>
+                            <th>บุคลากร / ตัวชี้วัด</th>
+                            <th>Pre-Test</th>
+                            <th>Mock 1</th>
+                            <th>Mock 2</th>
+                            <th>Mock 3</th>
+                            <th>อบรม (%)</th>
+                            <th>สถานะความพร้อม</th>
+                            <th>ผลสอบจริง</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><b>ตัวอย่างพนักงาน A</b></td>
+                            <td>52%</td>
+                            <td>60%</td>
+                            <td>68%</td>
+                            <td>78%</td>
+                            <td>95%</td>
+                            <td><span class="status-dot dot-green"></span> 🟢 Ready (พร้อม)</td>
+                            <td><b style="color:#10b981;">✓ ผ่าน</b></td>
+                        </tr>
+                        <tr>
+                            <td><b>ตัวอย่างพนักงาน B</b></td>
+                            <td>45%</td>
+                            <td>48%</td>
+                            <td>55%</td>
+                            <td>62%</td>
+                            <td>90%</td>
+                            <td><span class="status-dot dot-yellow"></span> 🟡 Need Attention</td>
+                            <td>-</td>
+                        </tr>
+                        <tr>
+                            <td><b>ตัวอย่างพนักงาน C</b></td>
+                            <td>38%</td>
+                            <td>42%</td>
+                            <td>45%</td>
+                            <td>48%</td>
+                            <td>70%</td>
+                            <td><span class="status-dot dot-red"></span> 🔴 Critical (เร่งรัด)</td>
+                            <td>-</td>
+                        </tr>
+                    </tbody>
+                </table>
+                <p style="font-size: 0.74rem; color: var(--text-dim);">
+                    *ระบบติดตาม Trend คะแนนความพร้อมรายบุคคล ไม่ใช่ดูเพียงผลสอบผ่าน/ไม่ผ่าน เพื่อส่งเสริมการพัฒนาต่อเนื่อง
+                </p>
             </div>
 
             <!-- Right: Strategic Recommendations -->
             <div class="section-box">
                 <div class="section-title">
-                    <i class="fa-solid fa-gem"></i> ข้อเสนอแนะเชิงกลยุทธ์
+                    <i class="fa-solid fa-gem"></i> ข้อเสนอแนะเชิงกลยุทธ์ตามแผนปฏิบัติการ 2569
                 </div>
                 <div class="rec-grid">
                     <div class="rec-item">
                         <i class="fa-solid fa-shield-halved rec-icon"></i>
                         <div class="rec-text">
-                            <h4>1. ใช้ระบบ "Mock Exam Readiness Gateway" ประกันผลสอบ</h4>
-                            <p>กำหนดเกณฑ์ผ่านคลังข้อสอบจำลอง &gt;75% ก่อนอนุมัติสอบจริง เพื่อการันตีสอบผ่านครั้งแรก ลดความเสี่ยงสูญเสียสิทธิ์สอบ 3 ครั้ง</p>
+                            <h4>1. ใช้ Mock-Up Readiness Gateway >=80% การันตีความพร้อม</h4>
+                            <p>จำลองสอบ 3 รอบ วิเคราะห์ Gap รายบุคคล เพื่อให้มีผู้ผ่านเกณฑ์ Readiness ก่อนสอบจริง >=80%</p>
                         </div>
                     </div>
                     <div class="rec-item">
                         <i class="fa-solid fa-rocket rec-icon"></i>
                         <div class="rec-text">
-                            <h4>2. โปรแกรม "CPIAT Fast-Bridge to CIA/CISA" ต่อยอดสากลทันที</h4>
-                            <p>นำผู้ผ่าน CPIAT 16 คนเดิม ติวต่อยอดเนื้อหาต่างของ CIA/CISA ทันที เพื่อรับเกณฑ์ปี 2570 (CPIAT 3:1) ให้ยกระดับสู่วุฒิบัตรสากล</p>
+                            <h4>2. โปรแกรม "CPIAT Fast-Bridge to CIA/CISA" ต่อยอดสากล</h4>
+                            <p>นำผู้ผ่าน CPIAT 16 คนเดิม ติวต่อยอดเนื้อหาต่างของ CIA/CISA เพื่อรับเกณฑ์ปี 2570 (CPIAT 3:1) ให้ยกระดับสู่วุฒิบัตรสากล</p>
                         </div>
                     </div>
                     <div class="rec-item">
                         <i class="fa-solid fa-wand-magic-sparkles rec-icon"></i>
                         <div class="rec-text">
-                            <h4>3. สตภ. AI Exam Assistant & In-House CPE Workshops</h4>
-                            <p>ใช้ AI ช่วยสรุปมาตรฐาน TH/EN สั้นกระชับ จัดสัมมนาเฉพาะทางเก็บชั่วโมง CPE ภายในองค์กร และแต่งตั้งเป็น Leader การตรวจสอบด้านเทคนิค หรือที่มีความสำคัญ</p>
+                            <h4>3. สตภ. AI Assistant & Leader การตรวจสอบด้านเทคนิค</h4>
+                            <p>ใช้ AI สรุปเนื้อหา จัดสัมมนาเฉพาะทางเก็บ CPE ภายในองค์กร และแต่งตั้งเป็น Leader การตรวจสอบด้านเทคนิค หรือที่มีความสำคัญ</p>
                         </div>
                     </div>
                 </div>
